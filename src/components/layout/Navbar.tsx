@@ -36,14 +36,10 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-3">
-          <img 
-            src="/logo.png" 
-            alt="ITS Global" 
-            className={`h-10 w-auto object-contain transition-all duration-300 hover:opacity-100 ${
-              isScrolled ? "brightness-0 opacity-80" : "brightness-0 invert opacity-80 drop-shadow-md"
-            }`}
-          />
+        <Link href="/" className="flex items-center gap-3 group">
+          <span className={`text-3xl font-serif tracking-tighter font-bold transition-all duration-300 group-hover:opacity-80 ${isScrolled ? "text-[#0F172A]" : "text-white drop-shadow-md"}`}>
+            Travel<span className="text-[#D4AF37]">.</span>
+          </span>
         </Link>
 
         {/* Desktop Nav */}

@@ -33,11 +33,9 @@ export default function Footer() {
             {/* Center Logo */}
             <div className="w-full lg:w-1/3 flex justify-center shrink-0">
               <Link href="/" className="group">
-                <img 
-                  src="/logo.png" 
-                  alt="ITS Global" 
-                  className="h-12 w-auto object-contain brightness-0 opacity-80 group-hover:opacity-100 transition-opacity"
-                />
+                <span className="text-4xl font-serif tracking-tighter font-bold text-[#0F172A] group-hover:text-[#D4AF37] transition-colors">
+                  Travel<span className="text-[#D4AF37] group-hover:text-[#0F172A] transition-colors">.</span>
+                </span>
               </Link>
             </div>
 
